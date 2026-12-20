@@ -55,18 +55,18 @@ I build desktop tools, game clients and developer tooling for game communities, 
 ## GitHub stats
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg">
-  <img src="./profile/stats-light.svg" alt="GitHub stats: stars, commits, PRs reviewed, PRs merged and current streak" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SnepCnep/SnepCnep/output/stats-dark.svg">
+  <img src="https://raw.githubusercontent.com/SnepCnep/SnepCnep/output/stats-light.svg" alt="GitHub stats: stars, commits, PRs reviewed, PRs merged and current streak" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/languages-dark.svg">
-  <img src="./profile/languages-light.svg" alt="Most used languages" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SnepCnep/SnepCnep/output/languages-dark.svg">
+  <img src="https://raw.githubusercontent.com/SnepCnep/SnepCnep/output/languages-light.svg" alt="Most used languages" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg">
-  <img src="./profile/snake-light.svg" alt="Snake eating my contribution graph" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SnepCnep/SnepCnep/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/SnepCnep/SnepCnep/output/snake-light.svg" alt="Snake eating my contribution graph" width="100%">
 </picture>
 
 <br><br>
