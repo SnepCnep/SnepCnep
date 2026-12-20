@@ -20,12 +20,12 @@ I build desktop tools, game clients and developer tooling for game communities, 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/SnepCnep/FClient">FClient</a></b> &nbsp;<code>FiveM</code><br><br>
-      A companion app for FiveM. Playtime, friends, servers and graphics packs in one place. Works with Legacy and Enhanced.
-    </td>
-    <td width="50%" valign="top">
       <b><a href="https://fernclient.net">Fern Client</a></b> &nbsp;<code>Minecraft</code> <code>Alpha</code><br><br>
       A fair-play Minecraft client with a custom HUD, a built-in Modrinth mod browser and Fabric &amp; NeoForge profiles.
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/SnepCnep/FClient">FClient</a></b> &nbsp;<code>FiveM</code><br><br>
+      A companion app for FiveM. Playtime, friends, servers and graphics packs in one place. Works with Legacy and Enhanced.
     </td>
   </tr>
 </table>
