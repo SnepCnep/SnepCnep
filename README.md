@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://snepcnep.nl"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=1000&color=FF6B4A&center=true&vCenter=true&width=560&lines=Building+Fern+Client;Tools+and+clients+for+game+communities;Lua+%C2%B7+TypeScript+%C2%B7+C%2B%2B;Based+in+the+Netherlands+%F0%9F%87%B3%F0%9F%87%B1" alt="Building FClient and Fern Client. Tools and clients for game communities. Lua, TypeScript, C++. Based in the Netherlands."></a>
+  <a href="https://snepcnep.nl"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=1000&color=FF6B4A&center=true&vCenter=true&width=560&lines=Building+Fern+Client+for+Minecraft;Tools+and+clients+for+game+communities;Lua+%C2%B7+TypeScript+%C2%B7+C%2B%2B;Based+in+the+Netherlands+%F0%9F%87%B3%F0%9F%87%B1" alt="Building FClient and Fern Client. Tools and clients for game communities. Lua, TypeScript, C++. Based in the Netherlands."></a>
 </p>
 
 <p align="center">
