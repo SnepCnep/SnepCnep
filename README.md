@@ -47,7 +47,7 @@ I build desktop tools, game clients and developer tooling for game communities, 
 ## Stack
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=lua,ts,js,cpp,py,nodejs,nextjs,react,tailwind,postgres,mysql,vercel,git,discord&perline=14" alt="Lua, TypeScript, JavaScript, C++, Python, Node.js, Next.js, React, Tailwind, PostgreSQL, MySQL, Vercel, Git, Discord">
+  <img src="https://skillicons.dev/icons?i=rust,lua,ts,js,cpp,py,nodejs,nextjs,react,tailwind,postgres,mysql,vercel,git,discord&perline=14" alt="Lua, TypeScript, JavaScript, C++, Python, Node.js, Next.js, React, Tailwind, PostgreSQL, MySQL, Vercel, Git, Discord">
 </a>
 
 <br><br>
