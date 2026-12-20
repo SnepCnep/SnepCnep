@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+  <defs>
+    <pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#f3f5f7" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="320" rx="16" fill="#ffffff"/>
+  <rect width="1280" height="320" rx="16" fill="url(#g)"/>
+  <rect x="0.5" y="0.5" width="1279" height="319" rx="16" fill="none" stroke="#d1d9e0"/>
+  <rect x="80" y="96" width="4" height="128" fill="#e5482b"/>
+  <text x="112" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" letter-spacing="3" fill="#e5482b">HI, I'M</text>
+  <text x="108" y="190" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="#1f2328">SnepCnep</text>
+  <text x="112" y="226" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#59636e">Full-stack developer &amp; game scripter</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#59636e" text-anchor="end">
+    <text x="1200" y="128">Netherlands</text>
+    <text x="1200" y="164">FiveM · Minecraft · Roblox</text>
+    <text x="1200" y="200">Lua · TypeScript · C++</text>
+  </g>
+  <rect x="1040" y="220" width="160" height="2" fill="#d1d9e0"/>
+</svg>
