@@ -54,18 +54,21 @@ I build desktop tools, game clients and developer tooling for game communities, 
 
 ## GitHub stats
 
-<p align="center">
-  <img src="https://streakstats.vercel.app/api?username=snepcnep&show=reviews,prs_merged_percentage&show_icons=true&hide=contribs,prs,issues&include_all_commits=true&theme=dark" alt="GitHub stats">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=snepcnep&theme=dark&hide_border=false" alt="GitHub streak">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg">
+  <img src="./profile/stats-light.svg" alt="GitHub stats: stars, commits, PRs reviewed, PRs merged and current streak" width="100%">
+</picture>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SnepCnep/SnepCnep/output/snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/SnepCnep/SnepCnep/output/snake-light.svg" alt="Snake eating my contribution graph" width="100%">
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/languages-dark.svg">
+  <img src="./profile/languages-light.svg" alt="Most used languages" width="100%">
+</picture>
 
-<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg">
+  <img src="./profile/snake-light.svg" alt="Snake eating my contribution graph" width="100%">
+</picture>
+
+<br><br>
 
 <p align="center"><sub><i>Build with passion. Scale with purpose.</i></sub></p>
