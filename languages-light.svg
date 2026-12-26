@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="250" viewBox="0 0 1280 250">
+  <style>
+    .in { opacity: 0; animation: rise .7s cubic-bezier(.2,.7,.2,1) forwards; }
+    .ring { animation: ring 1.4s .4s cubic-bezier(.2,.7,.2,1) forwards; }
+    .bar { transform: scaleX(0); animation: grow 1.2s .3s cubic-bezier(.2,.7,.2,1) forwards; }
+    @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    @keyframes grow { to { transform: scaleX(1); } }
+    @keyframes ring { to { stroke-dashoffset: var(--to); } }
+    @media (prefers-reduced-motion: reduce) {
+      .in, .bar { animation: none; opacity: 1; transform: none; }
+      .ring { animation: none; stroke-dashoffset: var(--to); }
+    }
+  </style>
+  <defs>
+    <pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#f3f5f7" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="250" rx="16" fill="#ffffff"/>
+  <rect width="1280" height="250" rx="16" fill="url(#g)"/>
+  <rect x="0.5" y="0.5" width="1279" height="249" rx="16" fill="none" stroke="#d1d9e0"/>
+  <rect x="64" y="52" width="4" height="18" fill="#e5482b"/>
+  <text x="80" y="66" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="3" fill="#e5482b">MOST USED LANGUAGES</text>
+  <text x="1216" y="66" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#59636e">public repos, by code size</text>
+  <clipPath id="c"><rect x="64" y="100" width="1152" height="14" rx="7"/></clipPath>
+  <rect x="64" y="100" width="1152" height="14" rx="7" fill="#e6eaef"/>
+  <g clip-path="url(#c)"><g class="bar" style="transform-origin:64px 0">
+    <rect x="64.0" y="100" width="405.0" height="14" fill="#3572A5"/>
+    <rect x="468.5" y="100" width="350.9" height="14" fill="#dea584"/>
+    <rect x="818.9" y="100" width="228.3" height="14" fill="#3178c6"/>
+    <rect x="1046.8" y="100" width="46.4" height="14" fill="#000080"/>
+    <rect x="1092.7" y="100" width="44.1" height="14" fill="#663399"/>
+    <rect x="1136.3" y="100" width="25.8" height="14" fill="#8b949e"/>
+    <rect x="1161.5" y="100" width="55.0" height="14" fill="#59636e"/>
+  </g></g>
+  <g class="in" style="animation-delay:0.50s">
+    <circle cx="70.0" cy="155" r="6" fill="#3572A5"/>
+    <text x="86.0" y="160" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#1f2328">Python</text>
+    <text x="312.0" y="160" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#59636e">35.1%</text>
+  </g>
+  <g class="in" style="animation-delay:0.56s">
+    <circle cx="358.0" cy="155" r="6" fill="#dea584"/>
+    <text x="374.0" y="160" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#1f2328">Rust</text>
+    <text x="600.0" y="160" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#59636e">30.4%</text>
+  </g>
+  <g class="in" style="animation-delay:0.62s">
+    <circle cx="646.0" cy="155" r="6" fill="#3178c6"/>
+    <text x="662.0" y="160" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#1f2328">TypeScript</text>
+    <text x="888.0" y="160" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#59636e">19.8%</text>
+  </g>
+  <g class="in" style="animation-delay:0.68s">
+    <circle cx="934.0" cy="155" r="6" fill="#000080"/>
+    <text x="950.0" y="160" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#1f2328">Lua</text>
+    <text x="1176.0" y="160" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#59636e">4.0%</text>
+  </g>
+  <g class="in" style="animation-delay:0.74s">
+    <circle cx="70.0" cy="195" r="6" fill="#663399"/>
+    <text x="86.0" y="200" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#1f2328">CSS</text>
+    <text x="312.0" y="200" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#59636e">3.8%</text>
+  </g>
+  <g class="in" style="animation-delay:0.80s">
+    <circle cx="358.0" cy="195" r="6" fill="#8b949e"/>
+    <text x="374.0" y="200" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#1f2328">NSIS</text>
+    <text x="600.0" y="200" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#59636e">2.2%</text>
+  </g>
+  <g class="in" style="animation-delay:0.86s">
+    <circle cx="646.0" cy="195" r="6" fill="#59636e"/>
+    <text x="662.0" y="200" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#1f2328">Other</text>
+    <text x="888.0" y="200" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#59636e">4.7%</text>
+  </g>
+</svg>

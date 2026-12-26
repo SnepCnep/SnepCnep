@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="330" viewBox="0 0 1280 330">
+  <style>
+    .in { opacity: 0; animation: rise .7s cubic-bezier(.2,.7,.2,1) forwards; }
+    .ring { animation: ring 1.4s .4s cubic-bezier(.2,.7,.2,1) forwards; }
+    .bar { transform: scaleX(0); animation: grow 1.2s .3s cubic-bezier(.2,.7,.2,1) forwards; }
+    @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    @keyframes grow { to { transform: scaleX(1); } }
+    @keyframes ring { to { stroke-dashoffset: var(--to); } }
+    @media (prefers-reduced-motion: reduce) {
+      .in, .bar { animation: none; opacity: 1; transform: none; }
+      .ring { animation: none; stroke-dashoffset: var(--to); }
+    }
+  </style>
+  <defs>
+    <pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#f3f5f7" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="330" rx="16" fill="#ffffff"/>
+  <rect width="1280" height="330" rx="16" fill="url(#g)"/>
+  <rect x="0.5" y="0.5" width="1279" height="329" rx="16" fill="none" stroke="#d1d9e0"/>
+  <rect x="64" y="52" width="4" height="18" fill="#e5482b"/>
+  <text x="80" y="66" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="3" fill="#e5482b">GITHUB STATS</text>
+  <text x="1216" y="66" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#59636e">10 repos · 13 followers</text>
+  <g class="in" style="animation-delay:0.10s">
+    <rect x="64" y="104" width="170" height="162" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+    <text x="86" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2" fill="#59636e">STARS</text>
+    <text x="84" y="236" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#1f2328">15</text>
+  </g>
+  <g class="in" style="animation-delay:0.18s">
+    <rect x="250" y="104" width="170" height="162" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+    <text x="272" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2" fill="#59636e">COMMITS</text>
+    <text x="270" y="236" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#1f2328">2.9k</text>
+  </g>
+  <g class="in" style="animation-delay:0.26s">
+    <rect x="436" y="104" width="170" height="162" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+    <text x="458" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2" fill="#59636e">PRS REVIEWED</text>
+    <text x="456" y="236" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#1f2328">0</text>
+  </g>
+  <g class="in" style="animation-delay:0.34s">
+    <rect x="622" y="104" width="170" height="162" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+    <text x="644" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2" fill="#59636e">PRS MERGED</text>
+    <text x="642" y="236" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#1f2328">78%</text>
+  </g>
+  <g class="in" style="animation-delay:.45s">
+    <rect x="832" y="104" width="384" height="162" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+    <circle cx="916" cy="185.0" r="52" fill="none" stroke="#e6eaef" stroke-width="8"/>
+    <circle class="ring" cx="916" cy="185.0" r="52" fill="none" stroke="#e5482b" stroke-width="8"
+            stroke-linecap="round" stroke-dasharray="326.7" stroke-dashoffset="326.7"
+            style="--to:93.4" transform="rotate(-90 916 185.0)"/>
+    <text x="916" y="197.0" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#1f2328">10</text>
+    <text x="1004" y="154" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2" fill="#59636e">CURRENT STREAK</text>
+    <text x="1004" y="182" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#1f2328">10 days</text>
+    <text x="1004" y="216" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#59636e">Longest: 14 days</text>
+    <text x="1004" y="240" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#59636e">2,922 contributions</text>
+  </g>
+</svg>
